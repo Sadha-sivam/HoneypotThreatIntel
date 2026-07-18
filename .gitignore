@@ -1,0 +1,28 @@
+# Secrets & credentials
+*.pem
+*.key
+.env
+*.cfg
+!etc/*.cfg.dist
+
+# AWS
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+cowrie-env/
+*.egg-info/
+
+# Cowrie runtime data
+var/
+docker/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

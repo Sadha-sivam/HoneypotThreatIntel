@@ -1,0 +1,19 @@
+timestamp,src_ip,event_id,username,password,input,message
+2026-07-18T00:44:39.398768Z,86.54.31.32,cowrie.session.connect,,,,New connection: 86.54.31.32:42288 (172.31.27.1:2222) [session: f374a71e7b97]
+2026-07-18T00:44:39.593518Z,86.54.31.32,cowrie.session.closed,,,,Connection lost after 194 milliseconds
+2026-07-18T01:51:48.951938Z,8.156.83.235,cowrie.session.connect,,,,New connection: 8.156.83.235:33432 (172.31.27.1:2222) [session: ba19f954a404]
+2026-07-18T01:52:06.469839Z,8.156.83.235,cowrie.client.version,,,,Remote SSH version: SSH-2.0-libssh_0.7.4
+2026-07-18T01:52:08.131287Z,8.156.83.235,cowrie.client.malformed_packet,,,,Malformed SSH packet (message 50, 362 bytes); disconnecting
+2026-07-18T01:52:08.131940Z,8.156.83.235,cowrie.session.closed,,,,Connection lost after 1679 milliseconds
+2026-07-18T04:24:55.639798Z,27.60.167.244,cowrie.login.success,test,anonyous,,login attempt [test/anonyous] succeeded
+2026-07-18T04:25:04.078125Z,27.60.167.244,cowrie.command.input,,,whoami,CMD: whoami
+2026-07-18T04:25:15.337538Z,27.60.167.244,cowrie.command.input,,,ls -la,CMD: ls -la
+2026-07-18T04:25:25.257770Z,27.60.167.244,cowrie.command.input,,,cd ..,CMD: cd ..
+2026-07-18T04:25:29.488104Z,27.60.167.244,cowrie.command.input,,,cd ..,CMD: cd ..
+2026-07-18T04:25:34.237762Z,27.60.167.244,cowrie.command.input,,,ls,CMD: ls
+2026-07-18T04:25:38.977716Z,27.60.167.244,cowrie.command.input,,,cd root,CMD: cd root
+2026-07-18T04:25:42.593380Z,27.60.167.244,cowrie.command.input,,,ls -la,CMD: ls -la
+2026-07-18T04:25:57.718289Z,27.60.167.244,cowrie.command.input,,,cd ..,CMD: cd ..
+2026-07-18T04:26:05.968327Z,27.60.167.244,cowrie.command.input,,,cd etc,CMD: cd etc
+2026-07-18T04:26:07.707788Z,27.60.167.244,cowrie.command.input,,,ls,CMD: ls
+2026-07-18T04:29:55.688057Z,27.60.167.244,cowrie.session.closed,,,,Connection lost
